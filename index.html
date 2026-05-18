@@ -117,17 +117,47 @@
                 <div><span>🔔</span> joy chiqsa Telegram orqali xabar berish</div>
               </div>
             </div>
-            <div class="search-preview">
-              <div>
-                <small>Yo‘nalish</small>
-                <strong>Toshkent → Buxoro</strong>
+            <form class="search-preview" data-telegram-search>
+              <div class="route-row">
+                <label class="search-field">
+                  <span>Qayerdan</span>
+                  <select name="from" aria-label="Qayerdan">
+                    <option value="TAS" selected>Toshkent</option>
+                    <option value="SAM">Samarqand</option>
+                    <option value="BUX">Buxoro</option>
+                    <option value="QAR">Qarshi</option>
+                    <option value="TER">Termiz</option>
+                    <option value="NUK">Nukus</option>
+                    <option value="XIV">Xiva</option>
+                    <option value="AND">Andijon</option>
+                    <option value="NAM">Namangan</option>
+                    <option value="FER">Farg‘ona</option>
+                  </select>
+                </label>
+                <button class="swap-route" type="button" aria-label="Yo‘nalishni almashtirish" data-swap-route>⇄</button>
+                <label class="search-field">
+                  <span>Qayerga</span>
+                  <select name="to" aria-label="Qayerga">
+                    <option value="TAS">Toshkent</option>
+                    <option value="SAM">Samarqand</option>
+                    <option value="BUX" selected>Buxoro</option>
+                    <option value="QAR">Qarshi</option>
+                    <option value="TER">Termiz</option>
+                    <option value="NUK">Nukus</option>
+                    <option value="XIV">Xiva</option>
+                    <option value="AND">Andijon</option>
+                    <option value="NAM">Namangan</option>
+                    <option value="FER">Farg‘ona</option>
+                  </select>
+                </label>
               </div>
-              <div>
-                <small>Sana</small>
-                <strong>24 may</strong>
-              </div>
-              <button type="button">Qidirish</button>
-            </div>
+              <label class="search-field">
+                <span>Sana</span>
+                <input name="date" type="date" aria-label="Sana" required />
+              </label>
+              <button class="search-submit" type="submit">Qidirish</button>
+              <p class="search-status" aria-live="polite" data-search-status></p>
+            </form>
           </div>
         </div>
       </section>

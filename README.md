@@ -23,6 +23,14 @@ Sof HTML/CSS/JS landing page. Build paytida fayllar `dist/` papkasiga yig'iladi;
 
 > Agar production domen `404 NOT_FOUND` qaytarsa, odatda Vercel `index.html` yo'q papkani serve qilayotgan bo'ladi. Ushbu repo `vercel.json` orqali `dist` outputni aniq belgilaydi.
 
+## Telegram deep-link
+
+Hero ichidagi mini-qidiruv botga quyidagi formatda payload yuboradi:
+
+`https://t.me/TicketRailwayBot?start=search_FROM_TO_YYYYMMDD`
+
+Masalan: `search_TAS_BUX_20260524`. Bot tarafida `/start` komandasi shu payloadni parse qilib, mos qidiruvni boshlashi kerak.
+
 ## Domen almashtirish
 
 Quyidagi joylarda `https://ticket-railway.uz/` ni o‘zingizning real domeningizga almashtiring:
