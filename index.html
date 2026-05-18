@@ -51,7 +51,7 @@
 </head>
 <body>
   <div class="page-shell">
-    <header class="site-header" data-reveal>
+    <header class="site-header">
       <a class="brand" href="#top" aria-label="Ticket Railway Bot bosh sahifa">
         <span class="brand-mark" aria-hidden="true">
           <svg viewBox="0 0 24 24" role="img">
@@ -74,10 +74,17 @@
     </header>
 
     <main id="top">
-      <section class="hero section-grid">
-        <div class="hero-content" data-reveal>
+      <section class="hero section-grid" aria-label="Ticket Railway Bot kirish qismi">
+        <div class="hero-content">
           <p class="eyebrow">O‘zbekiston temir yo‘llari uchun Telegram yordamchi</p>
-          <h1 class="intro-h1">Poyezd biletini qidirish va bo‘sh joyni kuzatish ancha osonroq.</h1>
+          <h1 class="intro-h1">
+            <span>Poyezd</span>
+            <span>biletini</span>
+            <span>qidirish</span>
+            <span>va bo‘sh joyni</span>
+            <span>kuzatish</span>
+            <span>ancha osonroq.</span>
+          </h1>
           <p class="hero-text">Ticket Railway Bot yo‘nalish va sana bo‘yicha bilet/joy holatini tekshiradi. Kerakli joy paydo bo‘lsa, Telegram orqali xabar olasiz.</p>
 
           <div class="hero-actions">
@@ -92,28 +99,35 @@
           </div>
         </div>
 
-        <div class="phone-card" data-reveal>
-          <div class="phone-top">
-            <span></span><span></span><span></span>
+        <div class="hero-visual">
+          <div class="rail-glow" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
           </div>
-          <div class="bot-message">
-            <p class="message-title">Assalomu alaykum! 👋</p>
-            <p>Men O‘zbekiston temir yo‘llari bo‘yicha bilet/joy holatini tekshiraman.</p>
-            <div class="mini-list">
-              <div><span>🎫</span> yo‘nalish va sana bo‘yicha bilet qidirish</div>
-              <div><span>🔔</span> joy chiqsa Telegram orqali xabar berish</div>
+          <div class="phone-card">
+            <div class="phone-top">
+              <span></span><span></span><span></span>
             </div>
-          </div>
-          <div class="search-preview">
-            <div>
-              <small>Yo‘nalish</small>
-              <strong>Toshkent → Buxoro</strong>
+            <div class="bot-message">
+              <p class="message-title">Assalomu alaykum! 👋</p>
+              <p>Men O‘zbekiston temir yo‘llari bo‘yicha bilet/joy holatini tekshiraman.</p>
+              <div class="mini-list">
+                <div><span>🎫</span> yo‘nalish va sana bo‘yicha bilet qidirish</div>
+                <div><span>🔔</span> joy chiqsa Telegram orqali xabar berish</div>
+              </div>
             </div>
-            <div>
-              <small>Sana</small>
-              <strong>24 may</strong>
+            <div class="search-preview">
+              <div>
+                <small>Yo‘nalish</small>
+                <strong>Toshkent → Buxoro</strong>
+              </div>
+              <div>
+                <small>Sana</small>
+                <strong>24 may</strong>
+              </div>
+              <button type="button">Qidirish</button>
             </div>
-            <button type="button">Qidirish</button>
           </div>
         </div>
       </section>
