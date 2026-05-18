@@ -1,6 +1,6 @@
 # Ticket Railway Bot Landing Page
 
-Sof HTML/CSS/JS landing page. Hech qanday `npm install` talab qilinmaydi.
+Sof HTML/CSS/JS landing page. Build paytida fayllar `dist/` papkasiga yig'iladi; tashqi dependency talab qilinmaydi.
 
 ## Fayllar
 
@@ -17,9 +17,11 @@ Sof HTML/CSS/JS landing page. Hech qanday `npm install` talab qilinmaydi.
 1. Fayllarni GitHub repositoryga yuklang.
 2. Vercelda `New Project` qiling.
 3. Framework preset: `Other`
-4. Build Command: bo‘sh qoldiring
-5. Output Directory: bo‘sh qoldiring yoki `.`
+4. Build Command: `npm run build`
+5. Output Directory: `dist`
 6. Deploy qiling.
+
+> Agar production domen `404 NOT_FOUND` qaytarsa, odatda Vercel `index.html` yo'q papkani serve qilayotgan bo'ladi. Ushbu repo `vercel.json` orqali `dist` outputni aniq belgilaydi.
 
 ## Domen almashtirish
 

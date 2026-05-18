@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ticket-railway.uz/sitemap.xml
+Sitemap: https://railwayticket-mu.vercel.app/sitemap.xml
